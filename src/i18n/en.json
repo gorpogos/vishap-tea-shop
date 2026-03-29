@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "shop": "Shop",
+    "cart": "Cart"
+  },
+  "home": {
+    "hero_title": "Tea crafted with intention",
+    "hero_subtitle": "A curated selection of exceptional teas from across the world.",
+    "hero_cta": "Explore collection",
+    "featured_title": "Featured teas"
+  },
+  "shop": {
+    "title": "Our collection",
+    "filter_all": "All",
+    "filter_green": "Green",
+    "filter_black": "Black",
+    "filter_white": "White",
+    "filter_oolong": "Oolong",
+    "filter_herbal": "Herbal",
+    "add_to_cart": "Add to cart"
+  },
+  "product": {
+    "add_to_cart": "Add to cart",
+    "back": "Back to shop",
+    "type": "Type",
+    "origin": "Origin",
+    "weight": "Weight"
+  },
+  "cart": {
+    "title": "Your cart",
+    "empty": "Your cart is empty.",
+    "browse": "Browse collection",
+    "total": "Total",
+    "checkout": "Checkout",
+    "remove": "Remove",
+    "quantity": "Qty"
+  },
+  "checkout": {
+    "title": "Place your order",
+    "name": "Full name",
+    "phone": "Phone number",
+    "address": "Delivery address",
+    "note": "Note (optional)",
+    "submit": "Confirm order",
+    "success_title": "Order confirmed!",
+    "success_text": "Please transfer the total amount to complete your order.",
+    "payment_details": "Payment details",
+    "bank": "Bank",
+    "account": "Account number",
+    "recipient": "Recipient",
+    "reference": "Reference (your name)"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}
